@@ -16,9 +16,4 @@ This dashboard analyzes operational KPIs including delivery performance, warehou
 - Trend analysis
 - Automated data refresh logic (if applicable)
 
-## 📸 Screenshots
-(Add images here)
 
-## 📁 Files
-- dashboard.pbix
-- sample_data.csv
